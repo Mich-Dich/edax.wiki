@@ -1,0 +1,1 @@
+The language rules live in [`docs/design/`](https://github.com/Mich-Dich/edax/blob/main/docs/design/README.md); this wiki links there instead of repeating them. `scripts/check_wiki_links.py` checks those links.
